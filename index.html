@@ -1,160 +1,247 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dharani - Portfolio</title>
-<link rel="stylesheet" href="style.css">
-<script src="https://kit.fontawesome.com/c4254e24a8.js" crossorigin="anonymous"></script>
-</head>
-<body>
-
-<div id="header">
-  <div class="container">
-    <nav>
-      <h1 class="logo"><span>D</span>harani.</h1>
-      <ul>
-        <li><a href="#header">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#internship">Internship</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-    <div class="header-content">
-      <div class="header-text">
-        <p>Full Stack Developer</p>
-        <h1>Hi, I'm <span>Dharani</span><br>From Tamil Nadu</h1>
-        <p class="small">III Year B.E - CSE student. I love to build beautiful and user-friendly websites.</p>
-        <a href="#contact" class="btn">Hire Me</a>
-      </div>
-      <div class="profile-image">
-        <img src="images/girl.png" alt="Dharani">
-      </div>
-    </div>
-  </div>
-</div>
-
-<div id="about">
-  <div class="container">
-    <div class="row">
-      <!-- 👉 IMAGE 2 - ABOUT PHOTO -->
-      <div class="about-col-1">
-        <img src="images/girl.png" alt="About Dharani">
-      </div>
-      <div class="about-col-2">
-        <h1 class="sub-title">About Me</h1>
-        <p>I am Dharani, a III Year B.E Computer Science Engineering student from Tamil Nadu. I am passionate about Web Development and learning Full Stack Development.</p>
-
-        <div class="tab-titles">
-          <p class="tab-links active-link" onclick="opentab('skills-tab', event)">Skills</p>
-          <p class="tab-links" onclick="opentab('experience', event)">Experience</p>
-          <p class="tab-links" onclick="opentab('education', event)">Education</p>
-        </div>
-
-        <div class="tab-contents active-tab" id="skills-tab">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dharani - Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/c4254e24a8.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div id="header">
+      <div class="container">
+        <nav>
+          <h1 class="logo"><span>D</span>harani.</h1>
           <ul>
-            <li><span>Web Development</span><br>HTML, CSS, JavaScript</li>
-            <li><span>Frontend</span><br>Responsive Design, UI Design</li>
-            <li><span>Programming</span><br>Python, Java, C</li>
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#internship">Internship</a></li>
+            <li><a href="#contact">Contact</a></li>
           </ul>
-        </div>
-        <div class="tab-contents" id="experience">
-          <ul>
-            <li><span>2026- Present</span><br>Full Stack Development Intern - Thiranex</li>
-            <li><span>Work</span><br>Building responsive websites, learning real project flow</li>
-          </ul>
-        </div>
-        <div class="tab-contents" id="education">
-          <ul>
-            <li><span>2024 - 2028</span><br>B.Tech - Computer Science Engineering</li>
-            <li><span>College</span><br>III Year, Tamil Nadu</li>
-          </ul>
+        </nav>
+        <div class="header-content">
+          <div class="header-text">
+            <p>Full Stack Developer</p>
+            <h1>Hi, I'm <span>Dharani</span><br />From Tamil Nadu</h1>
+            <p class="small">
+              III Year B.E - CSE student. I love to build beautiful and
+              user-friendly websites.
+            </p>
+            <a href="#contact" class="btn">Hire Me</a>
+          </div>
+          <div class="profile-image">
+            <img src="images/girl.png" alt="Dharani" />
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</div>
-<div id="skills">
-  <div class="container">
-    <h1 class="sub-title">My Skills</h1>
-    <div class="skills-list">
-      <div><i class="fa-brands fa-html5"></i><h2>HTML & CSS</h2><p>Clean and responsive website design.</p><div class="bar"><div class="fill" style="width:90%">90%</div></div></div>
-      <div><i class="fa-brands fa-js"></i><h2>JavaScript</h2><p>Interactive websites and logic building.</p><div class="bar"><div class="fill" style="width:75%">75%</div></div></div>
-      <div><i class="fa-brands fa-python"></i><h2>Python</h2><p>Basics and problem solving.</p><div class="bar"><div class="fill" style="width:80%">80%</div></div></div>
-      <div><i class="fa-brands fa-java"></i><h2>Java & C</h2><p>OOP concepts and college subjects.</p><div class="bar"><div class="fill" style="width:70%">70%</div></div></div>
-      <div><i class="fa-solid fa-database"></i><h2>SQL / DBMS</h2><p>Database design and queries.</p><div class="bar"><div class="fill" style="width:65%">65%</div></div></div>
-      <div><i class="fa-solid fa-pen-nib"></i><h2>UI Design</h2><p>Simple and user-friendly designs.</p><div class="bar"><div class="fill" style="width:70%">70%</div></div></div>
-    </div>
-  </div>
-</div>
 
-<div id="internship">
-  <div class="container">
-    <h1 class="sub-title">Internship</h1>
-    <div class="intern-box">
-      <div class="intern-left">
-        <h2>Full Stack Development Intern</h2>
-        <h3>Thiranex | 2026 - Present</h3>
-        <p>At Thiranex, I am learning how real websites are built from frontend to backend.</p>
-        <ul>
-          <li>✅ Learning HTML, CSS, JavaScript in depth</li>
-          <li>✅ Building responsive portfolio and mini projects</li>
-          <li>✅ Understanding real project flow and team work</li>
-          <li>✅ Practicing Git, problem solving and UI design</li>
-        </ul>
-      </div>
-      <div class="intern-right">
-        <h3>What I Learned</h3>
-        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span><span>Responsive Design</span><span>Team Work</span>
-      </div>
-    </div>
-  </div>
-</div>
+    <div id="about">
+      <div class="container">
+        <div class="row">
+          <!-- 👉 IMAGE 2 - ABOUT PHOTO -->
+          <div class="about-col-1">
+            <img src="images/girl.png" alt="About Dharani" />
+          </div>
+          <div class="about-col-2">
+            <h1 class="sub-title">About Me</h1>
+            <p>
+              I am Dharani, a III Year B.E Computer Science Engineering student
+              from Tamil Nadu. I am passionate about Web Development and
+              learning Full Stack Development.
+            </p>
 
-<div id="contact">
-  <div class="container">
-    <div class="row">
-      <div class="contact-left">
-        <h1 class="sub-title">Contact Me</h1>
-        <p><i class="fa-solid fa-envelope"></i> dharanistalin83@gmail.com</p>
-        <p><i class="fa-solid fa-location-dot"></i> Tamil Nadu, India</p>
-        <div class="social-icons">
-          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-          <a href="#"><i class="fa-brands fa-github"></i></a>
-          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <div class="tab-titles">
+              <p
+                class="tab-links active-link"
+                onclick="opentab('skills-tab', event)"
+              >
+                Skills
+              </p>
+              <p class="tab-links" onclick="opentab('experience', event)">
+                Experience
+              </p>
+              <p class="tab-links" onclick="opentab('education', event)">
+                Education
+              </p>
+            </div>
+
+            <div class="tab-contents active-tab" id="skills-tab">
+              <ul>
+                <li><span>Web Development</span><br />HTML, CSS, JavaScript</li>
+                <li><span>Frontend</span><br />Responsive Design, UI Design</li>
+                <li><span>Programming</span><br />Python, Java, C</li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="experience">
+              <ul>
+                <li>
+                  <span>2026- Present</span><br />Full Stack Development Intern
+                  - Thiranex
+                </li>
+                <li>
+                  <span>Work</span><br />Building responsive websites, learning
+                  real project flow
+                </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="education">
+              <ul>
+                <li>
+                  <span>2024 - 2028</span><br />B.Tech - Computer Science
+                  Engineering
+                </li>
+                <li><span>College</span><br />III Year, Tamil Nadu</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="contact-right">
-        <form action="https://formsubmit.co/dharanistalin83@gmail.com" method="POST">
-  <input type="text" name="name" placeholder="Your Name" required>
-  <input type="email" name="email" placeholder="Your Email" required>
-  <textarea name="message" rows="6" placeholder="Your Message"></textarea>
-  <input type="hidden" name="_captcha" value="false">
-  <input type="hidden" name="_template" value="table">
-  <button type="submit" class="btn btn2">Submit</button>
-</form>
+    </div>
+    <div id="skills">
+      <div class="container">
+        <h1 class="sub-title">My Skills</h1>
+        <div class="skills-list">
+          <div>
+            <i class="fa-brands fa-html5"></i>
+            <h2>HTML & CSS</h2>
+            <p>Clean and responsive website design.</p>
+            <div class="bar">
+              <div class="fill" style="width: 90%">90%</div>
+            </div>
+          </div>
+          <div>
+            <i class="fa-brands fa-js"></i>
+            <h2>JavaScript</h2>
+            <p>Interactive websites and logic building.</p>
+            <div class="bar">
+              <div class="fill" style="width: 75%">75%</div>
+            </div>
+          </div>
+          <div>
+            <i class="fa-brands fa-python"></i>
+            <h2>Python</h2>
+            <p>Basics and problem solving.</p>
+            <div class="bar">
+              <div class="fill" style="width: 80%">80%</div>
+            </div>
+          </div>
+          <div>
+            <i class="fa-brands fa-java"></i>
+            <h2>Java & C</h2>
+            <p>OOP concepts and college subjects.</p>
+            <div class="bar">
+              <div class="fill" style="width: 70%">70%</div>
+            </div>
+          </div>
+          <div>
+            <i class="fa-solid fa-database"></i>
+            <h2>SQL / DBMS</h2>
+            <p>Database design and queries.</p>
+            <div class="bar">
+              <div class="fill" style="width: 65%">65%</div>
+            </div>
+          </div>
+          <div>
+            <i class="fa-solid fa-pen-nib"></i>
+            <h2>UI Design</h2>
+            <p>Simple and user-friendly designs.</p>
+            <div class="bar">
+              <div class="fill" style="width: 70%">70%</div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
-  </div>
-  <div class="copyright"><p>Made by Dharani</p></div>
-</div>
 
-<script>
-  var tablinks = document.getElementsByClassName("tab-links");
-  var tabcontents = document.getElementsByClassName("tab-contents");
+    <div id="internship">
+      <div class="container">
+        <h1 class="sub-title">Internship</h1>
+        <div class="intern-box">
+          <div class="intern-left">
+            <h2>Full Stack Development Intern</h2>
+            <h3>Thiranex | 2026 - Present</h3>
+            <p>
+              At Thiranex, I am learning how real websites are built from
+              frontend to backend.
+            </p>
+            <ul>
+              <li>✅ Learning HTML, CSS, JavaScript in depth</li>
+              <li>✅ Building responsive portfolio and mini projects</li>
+              <li>✅ Understanding real project flow and team work</li>
+              <li>✅ Practicing Git, problem solving and UI design</li>
+            </ul>
+          </div>
+          <div class="intern-right">
+            <h3>What I Learned</h3>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span
+            ><span>GitHub</span><span>Responsive Design</span
+            ><span>Team Work</span>
+          </div>
+        </div>
+      </div>
+    </div>
 
-  function opentab(tabname, event){
-    for(let t of tablinks){
-      t.classList.remove("active-link");
-    }
-    for(let c of tabcontents){
-      c.classList.remove("active-tab");
-    }
-    event.currentTarget.classList.add("active-link");
-    document.getElementById(tabname).classList.add("active-tab");
-  }
-</script>
-</body>
+    <div id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="contact-left">
+            <h1 class="sub-title">Contact Me</h1>
+            <p>
+              <i class="fa-solid fa-envelope"></i> dharanistalin83@gmail.com
+            </p>
+            <p><i class="fa-solid fa-location-dot"></i> Tamil Nadu, India</p>
+            <div class="social-icons">
+              <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="#"><i class="fa-brands fa-github"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+          <div class="contact-right">
+            <form
+              action="https://formsubmit.co/dharanistalin83@gmail.com"
+              method="POST"
+            >
+              <input type="text" name="name" placeholder="Your Name" required />
+              <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                required
+              />
+              <textarea
+                name="message"
+                rows="6"
+                placeholder="Your Message"
+              ></textarea>
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
+              <button type="submit" class="btn btn2">Submit</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="copyright"><p>Made by Dharani</p></div>
+    </div>
+
+    <script>
+      var tablinks = document.getElementsByClassName("tab-links");
+      var tabcontents = document.getElementsByClassName("tab-contents");
+
+      function opentab(tabname, event) {
+        for (let t of tablinks) {
+          t.classList.remove("active-link");
+        }
+        for (let c of tabcontents) {
+          c.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+      }
+    </script>
+  </body>
 </html>
