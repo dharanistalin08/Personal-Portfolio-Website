@@ -404,8 +404,9 @@ nav .fa-solid {
   }
   nav ul .fa-solid {
     position: absolute;
-    top: 25px;
-    left: 25px;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
   }
 }
 .menu-btn {
