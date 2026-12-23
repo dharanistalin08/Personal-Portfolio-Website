@@ -408,3 +408,14 @@ nav .fa-solid {
     left: 25px;
   }
 }
+.menu-btn {
+  display: none;
+}
+@media only screen and (max-width: 600px) {
+  .menu-btn {
+    display: block;
+    font-size: 28px;
+    cursor: pointer;
+    color: white;
+  }
+}
